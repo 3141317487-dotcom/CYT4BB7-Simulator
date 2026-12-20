@@ -1,0 +1,14 @@
+﻿name 普通 PVC
+# Position in metres. Heading 0 = right. Negative angles turn left.
+field 7 5
+width 0.45
+start 3.25 4.55 0
+line 2.05
+turn 1.25 -90
+line 1.60
+turn 1.25 -90
+line 3.60
+turn 1.25 -90
+line 1.60
+turn 1.25 -90
+line 1.55

@@ -1,0 +1,17 @@
+﻿name 连续弯道
+field 7 5
+width 0.45
+start 3.25 4.55 0
+line 2.30
+turn 1 -90
+line 2.1
+turn 1 -90
+line 0.31794919
+turn 1 -60
+turn 1 120
+turn 1 -60
+line 0.31794919
+turn 1 -90
+line 2.1
+turn 1 -90
+line 1.8

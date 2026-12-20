@@ -1,0 +1,29 @@
+﻿name 单侧环岛
+field 7 5
+width 0.45
+start 4.05 0.40 180
+line 0.55
+
+line 1
+turn 0.80 -90
+line 1.30
+cross
+line 1.45
+turn 0.65 180
+line 0.8
+turn 0.65 90
+line 0.65
+cross
+line 1.80
+ring left 0.58
+line 1.80
+cross
+line 0.65
+turn 0.65 90
+line 0.8
+turn 0.65 180
+line 1.45
+cross
+line 1.30
+turn 0.80 -90
+line 0.45

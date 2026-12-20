@@ -1,0 +1,72 @@
+name 综合环岛
+# 参考图比例估算，长度单位为米。上方直道向右发车。
+field 10.65 6.30
+width 0.45
+start 1.35 0.45 0
+
+# 上方直道和中央单环，沿竖直道路向下行驶
+line 2.85
+turn 0.55 90
+line 1.05
+ring left 0.61
+line 1.05
+turn 0.55 -90
+
+# 右侧折返，四个十字分别沿横、纵方向各通过一次
+line 1.35
+cross
+line 1.20
+cross
+line 0.60
+turn 0.60 -90
+line 0.60
+cross
+line 0.60
+turn 0.60 -180
+line 0.60
+cross
+line 1.20
+cross
+line 0.60
+turn 0.60 180
+line 0.60
+cross
+line 0.60
+turn 0.60 90
+line 0.60
+cross
+line 1.20
+cross
+line 0.60
+
+# 右侧外圈、底部长直道
+turn 0.60 90
+line 2.30
+turn 0.55 90
+line 3.25
+
+# 底部连续弯，先低后高
+turn 0.50 100
+turn 0.50 -200
+turn 0.50 100
+line 0.12038449
+turn 0.50 90
+line 0.38
+turn 0.50 20
+turn 0.50 -220
+turn 0.50 20
+line 0.38
+turn 0.50 90
+line 1.53061476
+
+# 左下单环、左上回头弯
+turn 0.55 90
+line 1.10
+ring right 0.61
+line 1.05
+turn 0.55 90
+line 1.05
+turn 0.55 -180
+line 1.05
+turn 0.55 180
+line 0.40

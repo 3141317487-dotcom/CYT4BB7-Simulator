@@ -1,0 +1,17 @@
+/build/
+/simulator.exe
+/simulator-solo.exe
+/simulator-ring.exe
+/*.csv
+/__pycache__/
+
+/project-?.cfg
+/ring-?.cfg
+
+/captures/
+
+/profiles/
+
+# Local documentation and simulation reports
+/README*
+/docs/
